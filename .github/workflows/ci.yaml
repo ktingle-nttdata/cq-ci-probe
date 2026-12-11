@@ -21,7 +21,6 @@ jobs:
         with:
           node-version: 22.x
           cache: npm
-          cache-dependency-path: src/CrystalQuartz.Application.Client2/package-lock.json
 
       - name: Build Client2
         working-directory: src/CrystalQuartz.Application.Client2
