@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [master, develop]
+    branches: [master]
   pull_request:
 
 jobs:
@@ -21,7 +21,7 @@ jobs:
         with:
           node-version: 22.x
           cache: npm
-          cache-dependency-path: nonexistent-lock.json
+          cache-dependency-path: src/CrystalQuartz.Application.Client2/package-lock.json
 
       - name: Build Client2
         working-directory: src/CrystalQuartz.Application.Client2
